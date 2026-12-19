@@ -7,7 +7,7 @@ Live site: https://mohammadnia11.github.io/
 ## Structure
 
 - Pages: `index.html` (About), `publications.html`, `cv.html`, `tools.html` (software), `blog.html` (media coverage), `gallery.html`, `volcanoes.html`, `insar.html`, `people.html` (community) and `contact.html`.
-- Stylesheets, loaded in this order on every page: `site.css`, `upgrade-2026.css`, `assets/refinements.css`, `assets/academic.css`.
+- `assets/style.css`: the single stylesheet used by every page (fonts: Source Serif 4 and Source Sans 3).
 - `files/mohammadnia.bib`: BibTeX entries for all publications.
 - `tools/eq-volcano-explorer/`: the Earthquake–Volcano Proximity Explorer (source code: https://github.com/mohammadnia11/eq-volcano-explorer).
 - `images/`: photographs and figures.
